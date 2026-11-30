@@ -3,7 +3,7 @@
   background-image:none;
   position:relative;
   left:-0px;
-  width:1344px;
+  width:1497px;
   margin-left:auto;
   margin-right:auto;
   text-align:left;
@@ -21,8 +21,8 @@
   position:absolute;
   left:0px;
   top:0px;
-  width:1344px;
-  height:731px;
+  width:1334px;
+  height:726px;
   display:flex;
   transition:none;
 }
@@ -38,8 +38,8 @@
   position:absolute;
   left:0px;
   top:0px;
-  width:1344px;
-  height:731px;
+  width:1334px;
+  height:726px;
 }
 #u0_text {
   border-width:0px;
@@ -47,7 +47,15 @@
   text-transform:none;
   visibility:hidden;
 }
-#u1_div {
+#u1 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  height:0px;
+}
+#u2_div {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -55,7 +63,7 @@
   width:131px;
   height:40px;
   background:inherit;
-  background-color:rgba(30, 152, 215, 1);
+  background-color:rgba(217, 0, 27, 1);
   border-radius:66px;
   filter:drop-shadow(none);
   transition:none;
@@ -64,11 +72,11 @@
   font-style:normal;
   font-size:20px;
 }
-#u1 {
+#u2 {
   border-width:0px;
   position:absolute;
-  left:354px;
-  top:158px;
+  left:1147px;
+  top:191px;
   width:131px;
   height:40px;
   display:flex;
@@ -79,19 +87,63 @@
   font-style:normal;
   font-size:20px;
 }
-#u1 .text {
+#u2 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u1_text {
+#u2_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
 }
-#u2_div {
+#u3_div {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:164px;
+  height:18px;
+  background:inherit;
+  background-color:rgba(255, 255, 255, 0);
+  border-radius:0px;
+  filter:drop-shadow(none);
+  transition:none;
+  font-family:"PingFangSC-Regular", "PingFang SC", sans-serif;
+  font-weight:400;
+  font-style:normal;
+  color:#D9001B;
+}
+#u3 {
+  border-width:0px;
+  position:absolute;
+  left:1131px;
+  top:239px;
+  width:164px;
+  height:18px;
+  display:flex;
+  transition:none;
+  transform-origin:50% 50%;
+  font-family:"PingFangSC-Regular", "PingFang SC", sans-serif;
+  font-weight:400;
+  font-style:normal;
+  color:#D9001B;
+}
+#u3 .text {
+  position:absolute;
+  align-self:flex-start;
+  padding:0px 0px 0px 0px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u3_text {
+  border-width:0px;
+  white-space:nowrap;
+  text-transform:none;
+}
+#u4_div {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -107,11 +159,11 @@
   font-weight:400;
   font-style:normal;
 }
-#u2 {
+#u4 {
   border-width:0px;
   position:absolute;
-  left:683px;
-  top:158px;
+  left:1347px;
+  top:173px;
   width:150px;
   height:150px;
   display:flex;
@@ -121,14 +173,89 @@
   font-weight:400;
   font-style:normal;
 }
-#u2 .text {
+#u4 .text {
   position:absolute;
   align-self:flex-start;
   padding:10px 10px 10px 10px;
   box-sizing:border-box;
   width:100%;
 }
-#u2_text {
+#u4_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+}
+#u5 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:726px;
+  width:1334px;
+  height:725px;
+  display:flex;
+  transition:none;
+}
+#u5 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u5_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:1334px;
+  height:725px;
+}
+#u5_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u6_div {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:131px;
+  height:40px;
+  background:inherit;
+  background-color:rgba(217, 0, 27, 1);
+  border-radius:66px;
+  filter:drop-shadow(none);
+  transition:none;
+  font-family:"PingFangSC-Regular", "PingFang SC", sans-serif;
+  font-weight:400;
+  font-style:normal;
+  font-size:20px;
+}
+#u6 {
+  border-width:0px;
+  position:absolute;
+  left:173px;
+  top:810px;
+  width:131px;
+  height:40px;
+  display:flex;
+  transition:none;
+  transform-origin:50% 50%;
+  font-family:"PingFangSC-Regular", "PingFang SC", sans-serif;
+  font-weight:400;
+  font-style:normal;
+  font-size:20px;
+}
+#u6 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u6_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
